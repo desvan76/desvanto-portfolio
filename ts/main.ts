@@ -5,7 +5,7 @@
 // -----------------------------------------------------
 // 1. PENGATURAN
 // -----------------------------------------------------
-const NOMOR_WHATSAPP: string = "6281234567890";
+const NOMOR_WHATSAPP: string = "6285179987967";
 
 // Teks Peran Hero
 const DAFTAR_PERAN: string[] = ["Web Developer", "Frontend Developer", "TypeScript Enthusiast"];
