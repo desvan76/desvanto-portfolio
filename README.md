@@ -1,72 +1,47 @@
-# Personal Website & Portfolio – Desvanto
+# ✦ Desvanto — Personal Portfolio
 
-Website portfolio pribadi yang dibuat dengan **HTML, CSS, Bootstrap, JavaScript, TypeScript, dan Local Storage**, lalu di-deploy ke **Netlify**.
+<h3 align="center">PERSONAL PORTFOLIO</h3>
 
-## ✨ Fitur
-- Navbar melayang (menu hamburger di HP) dan menu aktif otomatis saat scroll
-- Hero di tengah dengan avatar, teks peran yang berganti-ganti, dan angka statistik
-- Proyek tampil zig-zag dengan **tombol filter kategori**
-- Skill dikelompokkan: Frontend, Backend, Tools
-- Form kontak dengan validasi → pesan dikirim ke **WhatsApp**
-- **Local Storage**: draft form tersimpan otomatis + pilihan tema gelap/terang diingat
-- Tombol kembali ke atas & Download CV
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+</p>
 
-## 📁 Struktur Folder
-```
-portfolio/
-├── index.html          → halaman utama
-├── css/style.css       → tampilan (warna, ukuran, dll)
-├── ts/main.ts          → kode TypeScript (yang kita edit)
-├── js/main.js          → hasil compile TypeScript (dipakai browser)
-├── assets/             → logo, foto, CV
-├── tsconfig.json       → pengaturan TypeScript
-├── package.json        → perintah npm
-└── netlify.toml        → pengaturan deploy Netlify
-```
+<p align="center">
+  <a href="https://your-portfolio.netlify.app">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" />
+  </a>
+</p>
 
-## 🛠️ Cara Menjalankan
-1. Install [Node.js](https://nodejs.org).
-2. Buka folder ini di VS Code, lalu di terminal ketik:
-   ```bash
-   npm install
-   npm run build     # ubah ts/main.ts menjadi js/main.js
-   ```
-3. Buka `index.html` dengan ekstensi **Live Server**.
+---
 
-> Saat sedang coding, pakai `npm run watch` supaya TypeScript otomatis di-compile setiap kali disimpan.
+## ✨ Features
 
-## ✏️ Yang Perlu Kamu Ganti
-| Apa | Di mana |
-|---|---|
-| Nomor WhatsApp | `ts/main.ts` → `NOMOR_WHATSAPP` |
-| Data proyek & skill | `ts/main.ts` → `projects` dan `skillGroups` |
-| Teks peran di hero | `ts/main.ts` → `DAFTAR_PERAN` |
-| Nomor WA yang tampil | `index.html` → `id="wa-number"` |
-| Foto profil | `assets/avatar.svg` (atau ganti src di `index.html`) |
-| Screenshot proyek | simpan di `assets/`, isi `image: "assets/nama.png"` |
-| CV | `assets/CV-Desvanto.pdf` |
-| Link sosial media & email | `index.html` |
+| Feature | Description |
+|:---|:---|
+| Responsive Navbar | Floating navigation with mobile hamburger menu |
+| Hero Section | Animated role text and profile statistics |
+| Project Showcase | Zig-zag layout with category filters |
+| Skills | Categorized skills and technologies |
+| Contact Form | Form validation and WhatsApp integration |
+| Theme Switcher | Dark and light mode |
+| Local Storage | Saves theme preferences and form drafts |
+| Download CV | Direct CV download |
+| Back to Top | Smooth scroll navigation |
 
-## 🌿 Git & GitHub
-```bash
-git init
-git add .
-git commit -m "first commit: portfolio website"
-git branch -M main
-git remote add origin https://github.com/USERNAME/portfolio.git
-git push -u origin main
-```
-Setiap ada perubahan:
-```bash
-git add .
-git commit -m "update: tambah proyek baru"
-git push
-```
+## 🛠️ Tech Stack
 
-## 🚀 Deploy ke Netlify
-1. Login ke [netlify.com](https://netlify.com) pakai akun GitHub.
-2. Klik **Add new site → Import an existing project → GitHub**.
-3. Pilih repository `portfolio`.
-4. Pengaturan otomatis terbaca dari `netlify.toml`
-   (Build command: `npm run build`, Publish directory: `.`).
-5. Klik **Deploy**. Selesai! Setiap `git push`, Netlify otomatis update website.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,ts" alt="Tech Stack" />
+</p>
+
+---
+
+<p align="center">
+  Designed & Built by <strong>Desvanto</strong>
+  <br />
+  <sub>© 2026 All Rights Reserved.</sub>
+</p>
